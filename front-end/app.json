@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "AroAina",
+    "slug": "AroAina",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/AroAina_logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/AroAina_logo.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/AroAina_logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/AroAina_logo.png"
+    }
+  }
+}

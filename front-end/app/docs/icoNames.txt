@@ -1,0 +1,28 @@
+import { createStackNavigator } from "@react-navigation/stack";
+import HomeScreen from "../screens/HomeScreen";
+import ChatScreen from "../screens/ChatScreen";
+import AccountScreen from "../screens/AccountScreen";
+import InfoDeBase from "../screens/InfodeBase";
+import MedicInfo from "../screens/MedicInfo";
+
+const Stack = createStackNavigator();
+function StackNavigation() {
+  return (
+    <Stack.Navigator
+      screenOptions={{ header: () => null, animation: "slide_from_right" }}
+    >
+      <Stack.Screen name="Home" component={HomeScreen} />
+      <Stack.Screen
+        name="Chat"
+        component={ChatScreen}
+        options={{ animation: "fade" }}
+      />
+      <Stack.Screen name="Account" component={AccountScreen} />
+      <Stack.Screen name="InfoBase" component={InfoDeBase} />
+
+      <Stack.Screen name="MedicInfo" component={MedicInfo} />
+    </Stack.Navigator>
+  );
+}
+
+export default StackNavigation;

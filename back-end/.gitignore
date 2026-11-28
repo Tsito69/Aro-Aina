@@ -1,0 +1,5 @@
+# Ignorer les dépendances Node.js
+node_modules
+
+# Ignorer les fichiers d'environnement
+.env
